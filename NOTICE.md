@@ -29,7 +29,8 @@ dates) of every source it was made from.
   its players saw on Forever).
 - **NorgannonDB** by Maro (https://github.com/zmarotrix/NorgannonDB), GPL-3.0. Changed: compared with the world and
   ForeverDB.net, written as TrinityCore rows. Used for: vendor stock and drops (`2026_11_12_230_world_everlake_norgannondb_vendor_stock.sql`,
-  `2026_11_12_231_world_everlake_norgannondb_drops.sql`).
+  `2026_11_12_231_world_everlake_norgannondb_drops.sql`), creature factions
+  (`2026_11_28_105_world_everlake_creature_factions_on_live.sql`).
   NorgannonDB compiles QuestieDB (GPL-3.0), pfQuest by Shagu (https://github.com/shagu/pfQuest; MIT, Copyright (c)
   2017-2021 Eric Mauser (Shagu)), DungeonJournal by Exehn (used with the author's permission, on condition of this
   credit), cmangos classic-db (GPL-3.0) and its Collector players' recordings; its NOTICE.md lists them.
@@ -533,5 +534,9 @@ gave it:
 - `2026_11_28_104_world_everlake_mob_aggro_lines.sql` (125 creatures call out as a fight starts, as on live: "Guards!
   Help me!", "Sentinels, come to my defense!", "Intruders! Attack the intruders!") takes the lines from Wowhead's Forever
   database and their text rows and timing from the realm's other creatures that say them.
+
+- `2026_11_28_105_world_everlake_creature_factions_on_live.sql` (20 creatures, among them the Lunar Festival Revelers,
+  The Abominable Greench, Balos Jacken and Lathoric the Black, get the faction live Forever gives them) uses NorgannonDB's
+  npcs.lua faction templates, checked against Wowhead's React line or EG Link's reaction counts.
 
 Game content such as names and text belongs to Blizzard Entertainment.
