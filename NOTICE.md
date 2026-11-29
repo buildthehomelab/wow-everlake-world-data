@@ -577,6 +577,10 @@ gave it:
 - `2026_11_28_111_world_everlake_missing_skinning_tables_2.sql` (25 skinnable creatures get skinning tables: Draka and
   Duros, Forever's Emerald Dream dragonkin and whelps, and others) uses Wowhead Forever's skinning tabs.
 
+- `2026_11_28_112_world_everlake_pickpocket_items_on_live.sql` (150 creatures' pickpocket tables get the items rogues
+  pick from them often on live: potions, food, junkboxes, Boot Knives, Forever's grey items) uses Wowhead Forever's
+  pickpocketing tabs.
+
 - `2026_11_28_114_world_everlake_vendor_items_on_live_2.sql` (Dala Fairmaw sells Recipe: Alchemist's Stone for Deadwood
   Tribal Beads, as on live) uses Wowhead Forever's sells tab.
 
