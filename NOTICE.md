@@ -661,4 +661,8 @@ gave it:
   Marauder's and Forever's undead camp mobs') uses Wowhead Forever's drop counts, checked against Icy Veins' recorded
   chances.
 
+- `2026_11_29_110_world_everlake_creature_factions_on_live_2.sql` (live factions for the Scourge Invasion's Argent Dawn
+  NPCs, the Death's Head Ward Keeper and the Hive'Zora Tunneler) uses NorgannonDB's faction templates, checked against
+  Wowhead Forever's reactions.
+
 Game content such as names and text belongs to Blizzard Entertainment.
