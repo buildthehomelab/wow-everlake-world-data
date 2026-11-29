@@ -635,4 +635,8 @@ gave it:
 - `2026_11_29_101_world_everlake_gossip_text_on_live_2.sql` (greetings for Emissary Jacques and four of Forever's mount
   showcases) uses Icy Veins' recorded live gossip, matched to the client's broadcast text.
 
+- `2026_11_29_102_world_everlake_mob_lines_on_live_3.sql` (aggro lines for 28 more creatures, among them the Scarlet
+  Crusade mobs, the Palemane gnolls, ogres and Zul'Gurub's trolls) uses Wowhead Forever's quotes, matched to the
+  realm's own lines and their SmartAI triggers.
+
 Game content such as names and text belongs to Blizzard Entertainment.
