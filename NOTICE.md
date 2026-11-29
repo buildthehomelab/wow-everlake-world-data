@@ -657,4 +657,8 @@ gave it:
 - `2026_11_29_108_world_everlake_unit_class_on_live.sql` (194 Forever creatures imported as warriors get their live
   class, so the casters have mana) uses Icy Veins' recorded live unit class.
 
+- `2026_11_29_110_world_everlake_creature_factions_on_live_2.sql` (live factions for the Scourge Invasion's Argent Dawn
+  NPCs, the Death's Head Ward Keeper and the Hive'Zora Tunneler) uses NorgannonDB's faction templates, checked against
+  Wowhead Forever's reactions.
+
 Game content such as names and text belongs to Blizzard Entertainment.
