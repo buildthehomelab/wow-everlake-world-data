@@ -594,4 +594,7 @@ gave it:
 - `2026_11_28_116_world_everlake_mob_lines_on_live_2.sql` (25 more creatures say their live lines: ogres, gnolls, Defias,
   Dragonmaw, the Venture Co. foremen) uses Wowhead Forever's Quotes.
 
+- `2026_11_28_117_world_everlake_mob_spells_on_live_2.sql` (25 more creatures cast their live spells, many of them
+  Forever's Emerald Dream creatures) uses Wowhead Forever's abilities tabs, timed as the realm's other casters.
+
 Game content such as names and text belongs to Blizzard Entertainment.
