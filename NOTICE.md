@@ -625,4 +625,8 @@ gave it:
 - `2026_11_29_98_world_everlake_missing_skinning_tables_3.sql` (skinning for Bloodhound Runt, Slavering Hound and
   Riding Wolf) uses Wowhead Forever's leather counts, checked against Icy Veins' recorded skins.
 
+- `2026_11_29_99_world_everlake_pickpocket_on_live_2.sql` (pickpocket loot for 18 more creatures, among them the
+  Timberlings, Paletusks and Blackthorne cultists, and 9 missing items on Grand Crusader Dathrohan and 4 others) uses
+  Wowhead Forever's pickpocketing counts.
+
 Game content such as names and text belongs to Blizzard Entertainment.
