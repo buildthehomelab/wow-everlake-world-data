@@ -496,6 +496,8 @@ gave it:
   EG Link's live recordings and its giver and ender from QuestieDB's Forever traces and ForeverDB.net.
 - `2026_11_29_70_world_everlake_lapress_unleashed_swarm.sql` (Lapress drops the toy Unleashed Swarm) takes the drop
   and its rate from Wowhead Forever's item page.
+- `2026_11_29_80_world_everlake_anthion_old_parting_words.sql` (Anthion Harmon stops offering the old Anthion's
+  Parting Words that 2026_11_28_100 gave him) uses the realm's own rows; no outside source.
 - `2026_11_29_90_world_everlake_hyjal_silphium.sql` (the Hyjal Silphium herb in Mount Hyjal) takes the object and
   its loot from EG Link's live recordings and Icy Veins' gameobject record, and its spots from Wowhead Forever's
   object map; heights are read from Everlake's own maps.
@@ -562,5 +564,8 @@ gave it:
 - `2026_11_28_108_world_everlake_creature_gold_on_live.sql` (8 creatures drop the money they drop on live, among them
   Chieftain Deeproar, Ragglesnout, the Necromancers and Blackmaw Hold's imps and cultists) uses Wowhead Forever's Worth,
   checked against Icy Veins' recorded coin.
+
+- `2026_11_28_109_world_everlake_tame_abilities_on_live.sql` (35 tameable beasts teach the pet abilities they teach on
+  live, mostly Forever's Savage Rend, Web, Swipe, Mine! and Sonic Blast ranks) uses Wowhead Forever's teaches-ability tabs.
 
 Game content such as names and text belongs to Blizzard Entertainment.
