@@ -618,4 +618,8 @@ gave it:
 - `2026_11_29_96_world_everlake_selendre_gold.sql` (Deathspeaker Selendre drops the money she drops on live) uses
   Wowhead Forever's Worth, checked against Icy Veins' recorded coin.
 
+- `2026_11_29_97_world_everlake_creature_loot_items_on_live_2.sql` (12 drops on 4 rares: the small pouches on
+  Hammerspine, Nightscreech and Thornstarter Igleg, and Demonic Rune on Pimgib) uses Wowhead Forever's drop counts,
+  checked against Icy Veins' recorded chances.
+
 Game content such as names and text belongs to Blizzard Entertainment.
