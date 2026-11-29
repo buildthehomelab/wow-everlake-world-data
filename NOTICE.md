@@ -632,4 +632,7 @@ gave it:
 - `2026_11_29_100_world_everlake_liv_bradford_vendor.sql` (Liv Bradford, Stormwind's bartender, sells her six drinks)
   uses Wowhead Forever's wares, checked against Icy Veins' recorded wares and vendor service.
 
+- `2026_11_29_101_world_everlake_gossip_text_on_live_2.sql` (greetings for Emissary Jacques and four of Forever's mount
+  showcases) uses Icy Veins' recorded live gossip, matched to the client's broadcast text.
+
 Game content such as names and text belongs to Blizzard Entertainment.
