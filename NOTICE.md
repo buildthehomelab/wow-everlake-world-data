@@ -581,4 +581,7 @@ gave it:
   pick from them often on live: potions, food, junkboxes, Boot Knives, Forever's grey items) uses Wowhead Forever's
   pickpocketing tabs.
 
+- `2026_11_28_115_world_everlake_gossip_text_on_live.sql` (9 gossip NPCs that opened an empty window greet the player as
+  on live) uses Icy Veins' recorded live gossip and EG Link's broadcast text files (Efficient Games, CC BY 4.0).
+
 Game content such as names and text belongs to Blizzard Entertainment.
