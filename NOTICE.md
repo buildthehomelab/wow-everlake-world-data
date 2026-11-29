@@ -629,4 +629,8 @@ gave it:
   Timberlings, Paletusks and Blackthorne cultists, and 9 missing items on Grand Crusader Dathrohan and 4 others) uses
   Wowhead Forever's pickpocketing counts.
 
+- `2026_11_29_102_world_everlake_mob_lines_on_live_3.sql` (aggro lines for 28 more creatures, among them the Scarlet
+  Crusade mobs, the Palemane gnolls, ogres and Zul'Gurub's trolls) uses Wowhead Forever's quotes, matched to the
+  realm's own lines and their SmartAI triggers.
+
 Game content such as names and text belongs to Blizzard Entertainment.
