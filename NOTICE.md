@@ -600,4 +600,7 @@ gave it:
 - `2026_11_28_117_world_everlake_mob_spells_on_live_2.sql` (25 more creatures cast their live spells, many of them
   Forever's Emerald Dream creatures) uses Wowhead Forever's abilities tabs, timed as the realm's other casters.
 
+- `2026_11_28_118_world_everlake_creature_levels_on_live.sql` (99 creatures get their live level: 25 had none, 74 came in
+  with an inferred one) uses Wowhead Forever's level lines, checked against Icy Veins' and EG Link's recorded levels.
+
 Game content such as names and text belongs to Blizzard Entertainment.
