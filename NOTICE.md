@@ -565,4 +565,8 @@ gave it:
 - `2026_11_28_109_world_everlake_tame_abilities_on_live.sql` (35 tameable beasts teach the pet abilities they teach on
   live, mostly Forever's Savage Rend, Web, Swipe, Mine! and Sonic Blast ranks) uses Wowhead Forever's teaches-ability tabs.
 
+- `2026_11_28_110_world_everlake_ambient_spawns_on_live.sql` (353 spawns of 15 Forever critters and hostile creatures
+  live shows in the world, with loot and money for some) uses Wowhead Forever's map points, drop tabs and Worth, Icy
+  Veins' sightings and coin, and the tracker's height tool on the server's maps.
+
 Game content such as names and text belongs to Blizzard Entertainment.
