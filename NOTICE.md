@@ -639,4 +639,7 @@ gave it:
   Crusade mobs, the Palemane gnolls, ogres and Zul'Gurub's trolls) uses Wowhead Forever's quotes, matched to the
   realm's own lines and their SmartAI triggers.
 
+- `2026_11_29_103_world_everlake_mob_spells_on_live_3.sql` (the Booty Bay Elite's Hamstring, Mortal Strike and Shoot,
+  and Maul for the ambient Bear) uses Wowhead Forever's abilities, timed as the realm's other casters of each spell.
+
 Game content such as names and text belongs to Blizzard Entertainment.
