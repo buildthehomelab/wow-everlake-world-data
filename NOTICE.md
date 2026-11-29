@@ -612,4 +612,7 @@ gave it:
 - `2026_11_28_121_world_everlake_beast_attack_speed_on_live.sql` (26 tameable beasts swing at their live attack speed,
   and 8 of them pass it on to a tamed pet) uses Wowhead Forever's attack speeds.
 
+- `2026_11_28_122_world_everlake_loot_rates_on_live_3.sql` (335 loot chances set to live's, among them the Sealed Writs
+  and Forever's inferred world drops) uses Wowhead Forever's drop counts, checked against Icy Veins' recorded chances.
+
 Game content such as names and text belongs to Blizzard Entertainment.
