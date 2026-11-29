@@ -622,4 +622,7 @@ gave it:
   Hammerspine, Nightscreech and Thornstarter Igleg, and Demonic Rune on Pimgib) uses Wowhead Forever's drop counts,
   checked against Icy Veins' recorded chances.
 
+- `2026_11_29_98_world_everlake_missing_skinning_tables_3.sql` (skinning for Bloodhound Runt, Slavering Hound and
+  Riding Wolf) uses Wowhead Forever's leather counts, checked against Icy Veins' recorded skins.
+
 Game content such as names and text belongs to Blizzard Entertainment.
