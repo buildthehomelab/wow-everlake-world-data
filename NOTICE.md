@@ -565,4 +565,7 @@ gave it:
 - `2026_11_28_109_world_everlake_tame_abilities_on_live.sql` (35 tameable beasts teach the pet abilities they teach on
   live, mostly Forever's Savage Rend, Web, Swipe, Mine! and Sonic Blast ranks) uses Wowhead Forever's teaches-ability tabs.
 
+- `2026_11_28_111_world_everlake_missing_skinning_tables_2.sql` (25 skinnable creatures get skinning tables: Draka and
+  Duros, Forever's Emerald Dream dragonkin and whelps, and others) uses Wowhead Forever's skinning tabs.
+
 Game content such as names and text belongs to Blizzard Entertainment.
