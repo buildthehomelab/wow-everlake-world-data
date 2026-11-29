@@ -591,4 +591,7 @@ gave it:
 - `2026_11_28_115_world_everlake_gossip_text_on_live.sql` (9 gossip NPCs that opened an empty window greet the player as
   on live) uses Icy Veins' recorded live gossip and EG Link's broadcast text files (Efficient Games, CC BY 4.0).
 
+- `2026_11_28_116_world_everlake_mob_lines_on_live_2.sql` (25 more creatures say their live lines: ogres, gnolls, Defias,
+  Dragonmaw, the Venture Co. foremen) uses Wowhead Forever's Quotes.
+
 Game content such as names and text belongs to Blizzard Entertainment.
