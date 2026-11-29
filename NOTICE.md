@@ -494,6 +494,8 @@ gave it:
   turn-in.
 - `2026_11_29_60_world_everlake_field_of_honor_week_4.sql` (the quest Field of Honor: Week 4) takes the quest from
   EG Link's live recordings and its giver and ender from QuestieDB's Forever traces and ForeverDB.net.
+- `2026_11_29_70_world_everlake_lapress_unleashed_swarm.sql` (Lapress drops the toy Unleashed Swarm) takes the drop
+  and its rate from Wowhead Forever's item page.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
   auras, such as guards' stealth detection, get them back) uses the realm's own templates; no outside source.
 - `2026_11_28_40_world_everlake_paths_not_walked.sql` (three spawns that had a waypoint path but stood still now walk
