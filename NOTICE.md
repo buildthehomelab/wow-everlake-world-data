@@ -554,4 +554,8 @@ gave it:
 - `2026_11_28_107_world_everlake_skinning_items_on_live.sql` (9 creatures skin as on live: the green dragon oracles give
   Rugged Leather, The Beast Thick Leather, Gray Forest Wolf its Rough Wolf Pelt) uses Wowhead Forever's skinning tabs.
 
+- `2026_11_28_108_world_everlake_creature_gold_on_live.sql` (8 creatures drop the money they drop on live, among them
+  Chieftain Deeproar, Ragglesnout, the Necromancers and Blackmaw Hold's imps and cultists) uses Wowhead Forever's Worth,
+  checked against Icy Veins' recorded coin.
+
 Game content such as names and text belongs to Blizzard Entertainment.
