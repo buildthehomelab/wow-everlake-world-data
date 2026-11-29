@@ -629,4 +629,7 @@ gave it:
   Timberlings, Paletusks and Blackthorne cultists, and 9 missing items on Grand Crusader Dathrohan and 4 others) uses
   Wowhead Forever's pickpocketing counts.
 
+- `2026_11_29_101_world_everlake_gossip_text_on_live_2.sql` (greetings for Emissary Jacques and four of Forever's mount
+  showcases) uses Icy Veins' recorded live gossip, matched to the client's broadcast text.
+
 Game content such as names and text belongs to Blizzard Entertainment.
