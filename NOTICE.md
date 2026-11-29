@@ -571,6 +571,7 @@ gave it:
 - `2026_11_28_110_world_everlake_ambient_spawns_on_live.sql` (353 spawns of 15 Forever critters and hostile creatures
   live shows in the world, with loot and money for some) uses Wowhead Forever's map points, drop tabs and Worth, Icy
   Veins' sightings and coin, and the tracker's height tool on the server's maps.
+
 - `2026_11_28_111_world_everlake_missing_skinning_tables_2.sql` (25 skinnable creatures get skinning tables: Draka and
   Duros, Forever's Emerald Dream dragonkin and whelps, and others) uses Wowhead Forever's skinning tabs.
 
