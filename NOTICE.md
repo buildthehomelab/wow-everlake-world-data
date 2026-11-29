@@ -645,4 +645,7 @@ gave it:
 - `2026_11_29_104_world_everlake_missing_resistances.sql` (resistances for 31 creatures with none, among them the
   Scourge cultists, Cenarion druids and demons) uses VMaNGOS's creature resistances.
 
+- `2026_11_29_105_world_everlake_immunities_vmangos.sql` (school and mechanic immunities for 87 creatures with none and
+  the missing ones on 159 more) uses VMaNGOS's creature immunity masks (world database migration 20261124213711).
+
 Game content such as names and text belongs to Blizzard Entertainment.
