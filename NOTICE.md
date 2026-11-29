@@ -585,4 +585,7 @@ gave it:
   Syndicate Emblem by pickpocket, Soft Bushy Tail, Imperfect Draenethyst Fragment, and the Dreamspring owlkin's tables)
   uses Wowhead Forever's drop and pickpocketing tabs.
 
+- `2026_11_28_114_world_everlake_vendor_items_on_live_2.sql` (Dala Fairmaw sells Recipe: Alchemist's Stone for Deadwood
+  Tribal Beads, as on live) uses Wowhead Forever's sells tab.
+
 Game content such as names and text belongs to Blizzard Entertainment.
