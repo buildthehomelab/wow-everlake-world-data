@@ -7,7 +7,7 @@
 -- chance (within 0.6 to 1.6 of Wowhead's). Here the 335 of them that are at least half a percentage point off; the
 -- others differ by less (a 0.32% crate where live gives 0.1%) and are left for now.
 -- Most: Sealed Expert's and Journeyman's Writs (262889, 262888) at 0.01-0.04% where live drops them in 0.5 to 3% of
--- kills, on 48 creatures (Scarlet Monastery, Razorfen, Zul'Farrak, the Plaguelands, Forever's own camps); the Scarlet
+-- kills, on 39 creatures (Scarlet Monastery, Razorfen, Zul'Farrak, the Plaguelands, Forever's own camps); the Scarlet
 -- Monastery's Forever scrolls 215374-215376 at 0.01% (live 0.5 to 0.9%); items Forever's own creatures came in with at a
 -- flat 3% or an inferred 1 to 7%, where live gives far more (Shadowgale and Highlands Ursera 4775/6889: 53 to 70%) or
 -- far less (the Mana Fiend, the Remnants, the Suffused Treant and the 2506xx/2634xx camps: 0.3 to 2.5%); and a few dozen
