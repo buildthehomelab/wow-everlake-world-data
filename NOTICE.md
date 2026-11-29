@@ -498,6 +498,9 @@ gave it:
   and its rate from Wowhead Forever's item page.
 - `2026_11_29_80_world_everlake_anthion_old_parting_words.sql` (Anthion Harmon stops offering the old Anthion's
   Parting Words that 2026_11_28_100 gave him) uses the realm's own rows; no outside source.
+- `2026_11_29_90_world_everlake_hyjal_silphium.sql` (the Hyjal Silphium herb in Mount Hyjal) takes the object and
+  its loot from EG Link's live recordings and Icy Veins' gameobject record, and its spots from Wowhead Forever's
+  object map; heights are read from Everlake's own maps.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
   auras, such as guards' stealth detection, get them back) uses the realm's own templates; no outside source.
 - `2026_11_28_40_world_everlake_paths_not_walked.sql` (three spawns that had a waypoint path but stood still now walk
@@ -565,6 +568,9 @@ gave it:
 - `2026_11_28_109_world_everlake_tame_abilities_on_live.sql` (35 tameable beasts teach the pet abilities they teach on
   live, mostly Forever's Savage Rend, Web, Swipe, Mine! and Sonic Blast ranks) uses Wowhead Forever's teaches-ability tabs.
 
+- `2026_11_28_110_world_everlake_ambient_spawns_on_live.sql` (353 spawns of 15 Forever critters and hostile creatures
+  live shows in the world, with loot and money for some) uses Wowhead Forever's map points, drop tabs and Worth, Icy
+  Veins' sightings and coin, and the tracker's height tool on the server's maps.
 - `2026_11_28_111_world_everlake_missing_skinning_tables_2.sql` (25 skinnable creatures get skinning tables: Draka and
   Duros, Forever's Emerald Dream dragonkin and whelps, and others) uses Wowhead Forever's skinning tabs.
 
