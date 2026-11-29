@@ -591,4 +591,7 @@ gave it:
 - `2026_11_28_115_world_everlake_gossip_text_on_live.sql` (9 gossip NPCs that opened an empty window greet the player as
   on live) uses Icy Veins' recorded live gossip and EG Link's broadcast text files (Efficient Games, CC BY 4.0).
 
+- `2026_11_28_117_world_everlake_mob_spells_on_live_2.sql` (25 more creatures cast their live spells, many of them
+  Forever's Emerald Dream creatures) uses Wowhead Forever's abilities tabs, timed as the realm's other casters.
+
 Game content such as names and text belongs to Blizzard Entertainment.
