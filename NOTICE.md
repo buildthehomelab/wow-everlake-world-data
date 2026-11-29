@@ -657,4 +657,8 @@ gave it:
 - `2026_11_29_108_world_everlake_unit_class_on_live.sql` (194 Forever creatures imported as warriors get their live
   class, so the casters have mana) uses Icy Veins' recorded live unit class.
 
+- `2026_11_29_109_world_everlake_loot_rates_on_live_4.sql` (19 loot chances set to live's, among them the Outcast
+  Marauder's and Forever's undead camp mobs') uses Wowhead Forever's drop counts, checked against Icy Veins' recorded
+  chances.
+
 Game content such as names and text belongs to Blizzard Entertainment.
