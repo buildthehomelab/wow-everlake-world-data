@@ -492,6 +492,8 @@ gave it:
 - `2026_11_29_50_world_everlake_dead_writs_out_of_letters.sql` (nine Craftsman's Writs with no turn-in leave the
   sealed writs) follows Wowhead Forever's quest and NPC pages and EG Link's quest records, none of which names their
   turn-in.
+- `2026_11_29_70_world_everlake_lapress_unleashed_swarm.sql` (Lapress drops the toy Unleashed Swarm) takes the drop
+  and its rate from Wowhead Forever's item page.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
   auras, such as guards' stealth detection, get them back) uses the realm's own templates; no outside source.
 - `2026_11_28_40_world_everlake_paths_not_walked.sql` (three spawns that had a waypoint path but stood still now walk
