@@ -603,4 +603,7 @@ gave it:
 - `2026_11_28_119_world_everlake_creature_health_on_live.sql` (366 Forever creatures get their live health multiplier
   in place of the import default of 1) uses Icy Veins' recorded health multipliers.
 
+- `2026_11_28_120_world_everlake_creature_mana_on_live.sql` (78 Forever creatures get their live mana multiplier in
+  place of the import default of 1) uses Icy Veins' recorded power multipliers.
+
 Game content such as names and text belongs to Blizzard Entertainment.
