@@ -648,4 +648,7 @@ gave it:
 - `2026_11_29_105_world_everlake_immunities_vmangos.sql` (school and mechanic immunities for 87 creatures with none and
   the missing ones on 159 more) uses VMaNGOS's creature immunity masks (world database migration 20261124213711).
 
+- `2026_11_29_108_world_everlake_unit_class_on_live.sql` (194 Forever creatures imported as warriors get their live
+  class, so the casters have mana) uses Icy Veins' recorded live unit class.
+
 Game content such as names and text belongs to Blizzard Entertainment.
