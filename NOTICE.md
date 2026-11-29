@@ -615,4 +615,7 @@ gave it:
 - `2026_11_28_122_world_everlake_loot_rates_on_live_3.sql` (335 loot chances set to live's, among them the Sealed Writs
   and Forever's inferred world drops) uses Wowhead Forever's drop counts, checked against Icy Veins' recorded chances.
 
+- `2026_11_29_96_world_everlake_selendre_gold.sql` (Deathspeaker Selendre drops the money she drops on live) uses
+  Wowhead Forever's Worth, checked against Icy Veins' recorded coin.
+
 Game content such as names and text belongs to Blizzard Entertainment.
