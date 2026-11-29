@@ -539,4 +539,8 @@ gave it:
   The Abominable Greench, Balos Jacken and Lathoric the Black, get the faction live Forever gives them) uses NorgannonDB's
   npcs.lua faction templates, checked against Wowhead's React line or EG Link's reaction counts.
 
+- `2026_11_28_106_world_everlake_creature_loot_items_on_live.sql` (85 creatures' loot tables get items they drop often on
+  live: rares' small bags, cloth, beast parts, Dreamscale, Blue Dragonscale and others) uses Wowhead Forever's drop tabs,
+  checked against Icy Veins' recorded loot where Icy Veins has enough kills.
+
 Game content such as names and text belongs to Blizzard Entertainment.
