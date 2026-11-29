@@ -503,6 +503,9 @@ gave it:
   object map; heights are read from Everlake's own maps.
 - `2026_11_29_100_world_everlake_wooden_figurine.sql` (the Wooden Figurine for What Is Love? in Ashenvale) takes
   the spot from Wowhead Forever's object map and NorgannonDB; the height is read from Everlake's own maps.
+- `2026_11_29_95_world_everlake_dungeon_chest_pools.sql` (Deadmines and Wailing Caverns chests spread over the
+  dungeon again) is written by hand. The pool layout and the two added spots (positions, rotations) are VMaNGOS'
+  (GPL-2.0, its world database db 6a1409d, patch 1.12); AzerothCore's base world was read as a second witness.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
   auras, such as guards' stealth detection, get them back) uses the realm's own templates; no outside source.
 - `2026_11_28_40_world_everlake_paths_not_walked.sql` (three spawns that had a waypoint path but stood still now walk
@@ -605,6 +608,9 @@ gave it:
 
 - `2026_11_28_120_world_everlake_creature_mana_on_live.sql` (78 Forever creatures get their live mana multiplier in
   place of the import default of 1) uses Icy Veins' recorded power multipliers.
+
+- `2026_11_28_121_world_everlake_beast_attack_speed_on_live.sql` (26 tameable beasts swing at their live attack speed,
+  and 8 of them pass it on to a tamed pet) uses Wowhead Forever's attack speeds.
 
 - `2026_11_28_122_world_everlake_loot_rates_on_live_3.sql` (335 loot chances set to live's, among them the Sealed Writs
   and Forever's inferred world drops) uses Wowhead Forever's drop counts, checked against Icy Veins' recorded chances.
