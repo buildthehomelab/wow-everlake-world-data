@@ -498,6 +498,8 @@ gave it:
   and its rate from Wowhead Forever's item page.
 - `2026_11_29_80_world_everlake_anthion_old_parting_words.sql` (Anthion Harmon stops offering the old Anthion's
   Parting Words that 2026_11_28_100 gave him) uses the realm's own rows; no outside source.
+- `2026_11_29_100_world_everlake_wooden_figurine.sql` (the Wooden Figurine for What Is Love? in Ashenvale) takes
+  the spot from Wowhead Forever's object map and NorgannonDB; the height is read from Everlake's own maps.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
   auras, such as guards' stealth detection, get them back) uses the realm's own templates; no outside source.
 - `2026_11_28_40_world_everlake_paths_not_walked.sql` (three spawns that had a waypoint path but stood still now walk
