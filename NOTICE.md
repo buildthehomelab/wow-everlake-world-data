@@ -572,4 +572,8 @@ gave it:
   live shows in the world, with loot and money for some) uses Wowhead Forever's map points, drop tabs and Worth, Icy
   Veins' sightings and coin, and the tracker's height tool on the server's maps.
 
+- `2026_11_28_112_world_everlake_pickpocket_items_on_live.sql` (151 creatures' pickpocket tables get the items rogues
+  pick from them often on live: potions, food, junkboxes, Boot Knives, Forever's grey items) uses Wowhead Forever's
+  pickpocketing tabs.
+
 Game content such as names and text belongs to Blizzard Entertainment.
