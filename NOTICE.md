@@ -558,4 +558,7 @@ gave it:
   Chieftain Deeproar, Ragglesnout, the Necromancers and Blackmaw Hold's imps and cultists) uses Wowhead Forever's Worth,
   checked against Icy Veins' recorded coin.
 
+- `2026_11_28_109_world_everlake_tame_abilities_on_live.sql` (35 tameable beasts teach the pet abilities they teach on
+  live, mostly Forever's Savage Rend, Web, Swipe, Mine! and Sonic Blast ranks) uses Wowhead Forever's teaches-ability tabs.
+
 Game content such as names and text belongs to Blizzard Entertainment.
