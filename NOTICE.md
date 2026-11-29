@@ -588,4 +588,7 @@ gave it:
 - `2026_11_28_114_world_everlake_vendor_items_on_live_2.sql` (Dala Fairmaw sells Recipe: Alchemist's Stone for Deadwood
   Tribal Beads, as on live) uses Wowhead Forever's sells tab.
 
+- `2026_11_28_115_world_everlake_gossip_text_on_live.sql` (9 gossip NPCs that opened an empty window greet the player as
+  on live) uses Icy Veins' recorded live gossip and EG Link's broadcast text files (Efficient Games, CC BY 4.0).
+
 Game content such as names and text belongs to Blizzard Entertainment.
