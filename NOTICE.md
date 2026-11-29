@@ -577,4 +577,7 @@ gave it:
 - `2026_11_28_111_world_everlake_missing_skinning_tables_2.sql` (25 skinnable creatures get skinning tables: Draka and
   Duros, Forever's Emerald Dream dragonkin and whelps, and others) uses Wowhead Forever's skinning tabs.
 
+- `2026_11_28_114_world_everlake_vendor_items_on_live_2.sql` (Dala Fairmaw sells Recipe: Alchemist's Stone for Deadwood
+  Tribal Beads, as on live) uses Wowhead Forever's sells tab.
+
 Game content such as names and text belongs to Blizzard Entertainment.
