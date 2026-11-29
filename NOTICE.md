@@ -648,6 +648,9 @@ gave it:
 - `2026_11_29_105_world_everlake_immunities_vmangos.sql` (school and mechanic immunities for 87 creatures with none and
   the missing ones on 159 more) uses VMaNGOS's creature immunity masks (world database migration 20261124213711).
 
+- `2026_11_29_106_world_everlake_kill_reputation_on_live.sql` (kill reputation for 16 creatures that gave none, for the
+  Argent Dawn, Wildhammer Clan, Booty Bay and Zandalar Tribe) uses Wowhead Forever's reputation rewards.
+
 - `2026_11_29_107_world_everlake_kill_reputation_values.sql` (kill reputation values and caps set to live's on 142
   creatures, among them Zul'Gurub, Molten Core, Ahn'Qiraj and Naxxramas) uses Wowhead Forever's reputation rewards.
 
