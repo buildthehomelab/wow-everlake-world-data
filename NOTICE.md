@@ -503,6 +503,9 @@ gave it:
   object map; heights are read from Everlake's own maps.
 - `2026_11_29_100_world_everlake_wooden_figurine.sql` (the Wooden Figurine for What Is Love? in Ashenvale) takes
   the spot from Wowhead Forever's object map and NorgannonDB; the height is read from Everlake's own maps.
+- `2026_11_29_95_world_everlake_dungeon_chest_pools.sql` (Deadmines and Wailing Caverns chests spread over the
+  dungeon again) is written by hand. The pool layout and the two added spots (positions, rotations) are VMaNGOS'
+  (GPL-2.0, its world database db 6a1409d, patch 1.12); AzerothCore's base world was read as a second witness.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
   auras, such as guards' stealth detection, get them back) uses the realm's own templates; no outside source.
 - `2026_11_28_40_world_everlake_paths_not_walked.sql` (three spawns that had a waypoint path but stood still now walk
