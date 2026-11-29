@@ -600,4 +600,7 @@ gave it:
 - `2026_11_28_118_world_everlake_creature_levels_on_live.sql` (99 creatures get their live level: 25 had none, 74 came in
   with an inferred one) uses Wowhead Forever's level lines, checked against Icy Veins' and EG Link's recorded levels.
 
+- `2026_11_28_120_world_everlake_creature_mana_on_live.sql` (78 Forever creatures get their live mana multiplier in
+  place of the import default of 1) uses Icy Veins' recorded power multipliers.
+
 Game content such as names and text belongs to Blizzard Entertainment.
