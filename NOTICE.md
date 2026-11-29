@@ -581,4 +581,7 @@ gave it:
   pick from them often on live: potions, food, junkboxes, Boot Knives, Forever's grey items) uses Wowhead Forever's
   pickpocketing tabs.
 
+- `2026_11_28_116_world_everlake_mob_lines_on_live_2.sql` (25 more creatures say their live lines: ogres, gnolls, Defias,
+  Dragonmaw, the Venture Co. foremen) uses Wowhead Forever's Quotes.
+
 Game content such as names and text belongs to Blizzard Entertainment.
