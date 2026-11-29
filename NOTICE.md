@@ -489,6 +489,9 @@ gave it:
 - `2026_11_29_40_world_everlake_harvest_golem_defensive.sql` (Harvest Golem V000-A spawns defensive and one of its
   spawns leaves Sentinel Hill) takes the creature flags from EG Link's live recordings and the new spot from Icy Veins'
   addon sightings; the height is read from Everlake's own maps.
+- `2026_11_29_50_world_everlake_dead_writs_out_of_letters.sql` (nine Craftsman's Writs with no turn-in leave the
+  sealed writs) follows Wowhead Forever's quest and NPC pages and EG Link's quest records, none of which names their
+  turn-in.
 - `2026_11_29_60_world_everlake_field_of_honor_week_4.sql` (the quest Field of Honor: Week 4) takes the quest from
   EG Link's live recordings and its giver and ender from QuestieDB's Forever traces and ForeverDB.net.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
@@ -547,5 +550,8 @@ gave it:
 - `2026_11_28_106_world_everlake_creature_loot_items_on_live.sql` (85 creatures' loot tables get items they drop often on
   live: rares' small bags, cloth, beast parts, Dreamscale, Blue Dragonscale and others) uses Wowhead Forever's drop tabs,
   checked against Icy Veins' recorded loot where Icy Veins has enough kills.
+
+- `2026_11_28_107_world_everlake_skinning_items_on_live.sql` (9 creatures skin as on live: the green dragon oracles give
+  Rugged Leather, The Beast Thick Leather, Gray Forest Wolf its Rough Wolf Pelt) uses Wowhead Forever's skinning tabs.
 
 Game content such as names and text belongs to Blizzard Entertainment.
