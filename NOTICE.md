@@ -597,4 +597,7 @@ gave it:
 - `2026_11_28_117_world_everlake_mob_spells_on_live_2.sql` (25 more creatures cast their live spells, many of them
   Forever's Emerald Dream creatures) uses Wowhead Forever's abilities tabs, timed as the realm's other casters.
 
+- `2026_11_28_119_world_everlake_creature_health_on_live.sql` (366 Forever creatures get their live health multiplier
+  in place of the import default of 1) uses Icy Veins' recorded health multipliers.
+
 Game content such as names and text belongs to Blizzard Entertainment.
