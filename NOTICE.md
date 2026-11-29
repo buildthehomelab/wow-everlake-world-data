@@ -489,6 +489,8 @@ gave it:
 - `2026_11_29_40_world_everlake_harvest_golem_defensive.sql` (Harvest Golem V000-A spawns defensive and one of its
   spawns leaves Sentinel Hill) takes the creature flags from EG Link's live recordings and the new spot from Icy Veins'
   addon sightings; the height is read from Everlake's own maps.
+- `2026_11_29_60_world_everlake_field_of_honor_week_4.sql` (the quest Field of Honor: Week 4) takes the quest from
+  EG Link's live recordings and its giver and ender from QuestieDB's Forever traces and ForeverDB.net.
 - `2026_11_28_30_world_everlake_spawn_rows_keep_template_auras.sql` (476 spawns whose own row hid their creature's
   auras, such as guards' stealth detection, get them back) uses the realm's own templates; no outside source.
 - `2026_11_28_40_world_everlake_paths_not_walked.sql` (three spawns that had a waypoint path but stood still now walk
