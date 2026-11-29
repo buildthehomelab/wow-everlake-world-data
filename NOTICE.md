@@ -603,6 +603,9 @@ gave it:
 - `2026_11_28_119_world_everlake_creature_health_on_live.sql` (366 Forever creatures get their live health multiplier
   in place of the import default of 1) uses Icy Veins' recorded health multipliers.
 
+- `2026_11_28_120_world_everlake_creature_mana_on_live.sql` (78 Forever creatures get their live mana multiplier in
+  place of the import default of 1) uses Icy Veins' recorded power multipliers.
+
 - `2026_11_28_121_world_everlake_beast_attack_speed_on_live.sql` (26 tameable beasts swing at their live attack speed,
   and 8 of them pass it on to a tamed pet) uses Wowhead Forever's attack speeds.
 
