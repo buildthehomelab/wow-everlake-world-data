@@ -629,4 +629,7 @@ gave it:
   Timberlings, Paletusks and Blackthorne cultists, and 9 missing items on Grand Crusader Dathrohan and 4 others) uses
   Wowhead Forever's pickpocketing counts.
 
+- `2026_11_29_100_world_everlake_liv_bradford_vendor.sql` (Liv Bradford, Stormwind's bartender, sells her six drinks)
+  uses Wowhead Forever's wares, checked against Icy Veins' recorded wares and vendor service.
+
 Game content such as names and text belongs to Blizzard Entertainment.
