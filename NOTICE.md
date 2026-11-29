@@ -642,6 +642,9 @@ gave it:
 - `2026_11_29_103_world_everlake_mob_spells_on_live_3.sql` (the Booty Bay Elite's Hamstring, Mortal Strike and Shoot,
   and Maul for the ambient Bear) uses Wowhead Forever's abilities, timed as the realm's other casters of each spell.
 
+- `2026_11_29_104_world_everlake_missing_resistances.sql` (resistances for 31 creatures with none, among them the
+  Scourge cultists, Cenarion druids and demons) uses VMaNGOS's creature resistances.
+
 - `2026_11_29_106_world_everlake_kill_reputation_on_live.sql` (kill reputation for 16 creatures that gave none, for the
   Argent Dawn, Wildhammer Clan, Booty Bay and Zandalar Tribe) uses Wowhead Forever's reputation rewards.
 
