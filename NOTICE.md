@@ -546,4 +546,7 @@ gave it:
   live: rares' small bags, cloth, beast parts, Dreamscale, Blue Dragonscale and others) uses Wowhead Forever's drop tabs,
   checked against Icy Veins' recorded loot where Icy Veins has enough kills.
 
+- `2026_11_28_107_world_everlake_skinning_items_on_live.sql` (9 creatures skin as on live: the green dragon oracles give
+  Rugged Leather, The Beast Thick Leather, Gray Forest Wolf its Rough Wolf Pelt) uses Wowhead Forever's skinning tabs.
+
 Game content such as names and text belongs to Blizzard Entertainment.
