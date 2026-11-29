@@ -654,4 +654,7 @@ gave it:
 - `2026_11_29_107_world_everlake_kill_reputation_values.sql` (kill reputation values and caps set to live's on 142
   creatures, among them Zul'Gurub, Molten Core, Ahn'Qiraj and Naxxramas) uses Wowhead Forever's reputation rewards.
 
+- `2026_11_29_108_world_everlake_unit_class_on_live.sql` (194 Forever creatures imported as warriors get their live
+  class, so the casters have mana) uses Icy Veins' recorded live unit class.
+
 Game content such as names and text belongs to Blizzard Entertainment.
