@@ -665,4 +665,8 @@ gave it:
   NPCs, the Death's Head Ward Keeper and the Hive'Zora Tunneler) uses NorgannonDB's faction templates, checked against
   Wowhead Forever's reactions.
 
+- `2026_11_29_111_world_everlake_creature_health_on_live_2.sql` (19 more Forever creatures get their live health
+  multiplier in place of the import default of 1, among them Elwynn's Rumblers and summoned adds) uses Icy Veins' recorded
+  health multipliers, with the vanilla creatures checked against EG Link's recorded live health.
+
 Game content such as names and text belongs to Blizzard Entertainment.
