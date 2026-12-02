@@ -669,4 +669,7 @@ gave it:
   multiplier in place of the import default of 1, among them Elwynn's Rumblers and summoned adds) uses Icy Veins' recorded
   health multipliers, with the vanilla creatures checked against EG Link's recorded live health.
 
+- `2026_12_02_10_world_everlake_quest_giver_spawn_flags.sql` (the quest giver flags of 63 imported NPCs) clears values the
+  imports wrote themselves; Furze's immunity is from Blizzard's hotfix notes of 1 December 2026.
+
 Game content such as names and text belongs to Blizzard Entertainment.
