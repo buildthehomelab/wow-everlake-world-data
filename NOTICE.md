@@ -676,4 +676,7 @@ gave it:
   in coin bags, two shaman quests) uses Wowhead Forever's pages, EG Link's recorded positions and players, Questie's drop
   records, ForeverDB.net's player records and the client's criteria trees.
 
+- `2026_12_02_30_world_everlake_lost_in_transit_crate.sql` (a stand-in crate for Lost in Transit) uses ForeverDB.net's player
+  records for its spot.
+
 Game content such as names and text belongs to Blizzard Entertainment.
