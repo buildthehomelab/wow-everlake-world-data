@@ -672,4 +672,8 @@ gave it:
 - `2026_12_02_10_world_everlake_quest_giver_spawn_flags.sql` (the quest giver flags of 63 imported NPCs) clears values the
   imports wrote themselves; Furze's immunity is from Blizzard's hotfix notes of 1 December 2026.
 
+- `2026_12_02_20_world_everlake_tracker_gaps_december.sql` (Field of Honor: Week 5, Chogg'Zac's spawn, six rare drops, money
+  in coin bags, two shaman quests) uses Wowhead Forever's pages, EG Link's recorded positions and players, Questie's drop
+  records, ForeverDB.net's player records and the client's criteria trees.
+
 Game content such as names and text belongs to Blizzard Entertainment.
